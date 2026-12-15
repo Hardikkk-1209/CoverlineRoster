@@ -1,0 +1,12 @@
+{
+  "name": "coverline",
+  "version": "1.0.0",
+  "description": "Coverage-first roster planning for multi-brand operations teams",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "test": "node --test tests/"
+  },
+  "license": "MIT"
+}
